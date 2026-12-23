@@ -124,7 +124,7 @@ PCTF{30ng4atu1ation
 
 当$  (P = Q) $时，斜率$  (k = \frac{3x_1^2}{2y_1} \pmod p) $
 
-新点 (R = P + Q = (x_3, y_3)) 的坐标为：
+新点 $(R = P + Q = (x_3, y_3))$ 的坐标为：
 
 $ x_3 = k^2 - x_1 - x_2 \pmod p  $
 

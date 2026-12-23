@@ -1,21 +1,30 @@
-import { Common as C } from "@/utils/Common/Common"; 
+import type { CollectionEntry } from "astro:content";
+import type { BaseFrontmatter } from "@/content.config";
 
-export interface WPFrontmatter
-{
-    title: string;
-    pubDate?: Date;
-    tags: string[];
+// Frontmatter
+
+// export interface WPFrontmatter
+// {
+//     title: string;
+//     pubDate?: Date;
+//     tags: string[];
     
-    type?: string;
+//     type?: string;
 
-    status: "draft" | "published";
-    questions?: string[];
-}
+//     status: "draft" | "published";
+//     questions?: string[];
+// }
 
-export interface WPCTFFrontmatter extends WPFrontmatter
-{
-    type: "Misc" | "Crypto" | "Reverse" | "Web" | "PWN" | "Digit Safety" | "Osint";
-}
+// export interface WPCTFFrontmatter extends WPFrontmatter
+// {
+//     type: "Misc" | "Crypto" | "Reverse" | "Web" | "PWN" | "Digit Safety" | "Osint";
+// }
+export type WPFrontmatter =
+    Pick<BaseFrontmatter, "title" | "pubDate" | "tags" | "status">
+    & {
+        type?: WPCTFFrontmatter["type"];
+        questions?: string[];
+    };
 
 export interface WPInfo
 {
@@ -27,6 +36,7 @@ export interface WPInfo
 
 
 
+// Button
 export interface WpBtnState
 {
     completed: boolean;
@@ -41,6 +51,7 @@ export interface WpBtnStateDetail
 
 
 
+// ??
 export interface BreadcrumbItem
 {
     label: string;
@@ -49,6 +60,7 @@ export interface BreadcrumbItem
 
 
 
+// Board
 export type ContentBlock =
     | { type: "title"; level: number; text: string }
     | { type: "text"; text: string }

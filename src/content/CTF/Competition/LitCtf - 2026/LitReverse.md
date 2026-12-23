@@ -48,7 +48,6 @@ LitCTF{rev05_rc4_variant_64!}
 
 ```python
 import ansk # 自定义的库
-# from ansk import *;
 
 cipher = ansk.get_str_hex('7B 3D 38 77 4E 72 42 7D 45 37 76 0F 53 53 4F 66 37 17 75 37 5F 49 58 72 74 7F 79 1F 3A 00 00 00')
 key = 'lit_rc4_key!'
